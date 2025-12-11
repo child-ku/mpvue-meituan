@@ -1,6 +1,7 @@
 {
   "pages": [
     "pages/home/main",
+    "pages/food/main",
     "pages/shoppingCart/main",
     "pages/submitOrder/main",
     "pages/me/main",
@@ -37,6 +38,12 @@
     "list": [{
         "pagePath": "pages/home/main",
         "text": "首页",
+        "iconPath": "static/images/icon_tabbar_home@3x.png",
+        "selectedIconPath": "static/images/icon_tabbar_home_selected@3x.png"
+      },
+      {
+        "pagePath": "pages/food/main",
+        "text": "美食",
         "iconPath": "static/images/icon_tabbar_home@3x.png",
         "selectedIconPath": "static/images/icon_tabbar_home_selected@3x.png"
       },
